@@ -1,4 +1,4 @@
-# 🌿 Raízes do Nordeste
+# 🌿 Raízes do Nordeste - Projeto Front-End
 
 **Delivery de comida nordestina** - Sistema completo de pedidos online
 
