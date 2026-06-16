@@ -1,0 +1,384 @@
+/* Padrão das Páginas */
+:root {
+    --terracota: #C65D2E;
+    --dourado: #E9A03B;
+    --verde: #4E7A4A;
+    --bege: #F8F3EA;
+    --marrom: #3A2A1E;
+    --fonte-titulo: 'Merriweather', serif;
+    --fonte-texto: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bege);
+    color: var(--marrom);
+    font-family: var(--fonte-texto);
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: white;
+    border-bottom: 2px solid var(--terracota);
+    padding: 1rem;
+    text-align: center;
+}
+
+.logo {
+    font-family: var(--fonte-titulo);
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--terracota);
+}
+
+/* Conteúdo principal */
+.conteudo-principal {
+    flex: 1;
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    width: 100%;
+}
+
+.page-title {
+    font-family: var(--fonte-titulo);
+    color: var(--terracota);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Container */
+.finalizar-container {
+    background-color: white;
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* Seções */
+.secao {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.secao:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.secao h2 {
+    font-size: 1.2rem;
+    color: var(--terracota);
+    margin-bottom: 1rem;
+}
+
+/* Itens do pedido */
+.item-pedido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.item-nome {
+    font-weight: 600;
+    flex: 2;
+}
+
+.item-obs {
+    font-size: 0.7rem;
+    color: var(--verde);
+    margin-top: 0.2rem;
+}
+
+.item-quantidade {
+    color: #666;
+    margin: 0 1rem;
+}
+
+.item-preco {
+    font-weight: 600;
+    color: var(--terracota);
+    min-width: 80px;
+    text-align: right;
+}
+
+.subtotal {
+    text-align: right;
+    padding-top: 0.8rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--terracota);
+}
+
+/* Opções de entrega */
+.opcoes-entrega {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+#enderecoDiv {
+    margin-top: 1rem;
+}
+
+#enderecoDiv label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+#enderecoSelect {
+    width: 100%;
+    padding: 0.7rem;
+    border: 2px solid var(--dourado);
+    border-radius: 12px;
+    font-family: var(--fonte-texto);
+    margin-bottom: 0.5rem;
+}
+
+.link-novo-endereco {
+    font-size: 0.8rem;
+    color: var(--verde);
+    text-decoration: none;
+}
+
+.link-novo-endereco:hover {
+    text-decoration: underline;
+}
+
+/* Cupom */
+.cupom-area {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.cupom-area input {
+    flex: 2;
+    padding: 0.7rem;
+    border: 2px solid var(--dourado);
+    border-radius: 12px;
+    outline: none;
+}
+
+.cupom-area button {
+    padding: 0.7rem 1.5rem;
+    background-color: var(--dourado);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cupom-area button:hover {
+    background-color: var(--terracota);
+}
+
+.cupom-mensagem {
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+.cupom-mensagem.sucesso {
+    color: var(--verde);
+}
+
+.cupom-mensagem.erro {
+    color: var(--terracota);
+}
+
+/* CPF */
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    margin-bottom: 0.5rem;
+}
+
+#cpfInputDiv {
+    margin-top: 0.5rem;
+}
+
+#cpfInput {
+    width: 100%;
+    padding: 0.7rem;
+    border: 2px solid var(--dourado);
+    border-radius: 12px;
+}
+
+#cpfInputDiv small {
+    font-size: 0.7rem;
+    color: #999;
+    display: block;
+    margin-top: 0.3rem;
+}
+
+/* Métodos de pagamento */
+.pagamento-info {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.metodos-pagamento {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.metodo-item {
+    padding: 0.5rem 1rem;
+    background-color: var(--bege);
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* Resumo final */
+.resumo-final {
+    background-color: var(--bege);
+    padding: 1rem;
+    border-radius: 16px;
+}
+
+.resumo-linha {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.resumo-linha.total {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--terracota);
+    border-top: 1px solid var(--dourado);
+    padding-top: 0.5rem;
+    margin-top: 0.3rem;
+}
+
+/* Botões */
+.botoes-final {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.btn-voltar, .btn-finalizar {
+    flex: 1;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-voltar {
+    background-color: #ddd;
+    color: var(--marrom);
+}
+
+.btn-voltar:hover {
+    background-color: #bbb;
+}
+
+.btn-finalizar {
+    background-color: var(--verde);
+    color: white;
+}
+
+.btn-finalizar:hover {
+    background-color: var(--terracota);
+}
+
+/* Rodapé */
+.rodape {
+    background-color: var(--marrom);
+    color: var(--bege);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+.rodape h3 {
+    font-family: var(--fonte-titulo);
+    color: var(--dourado);
+    margin-bottom: 0.5rem;
+}
+
+/* Mensagem flutuante */
+.mensagem {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--verde);
+    color: white;
+    padding: 10px 24px;
+    border-radius: 40px;
+    font-size: 14px;
+    z-index: 1000;
+    animation: fadeInUp 0.3s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .finalizar-container {
+        padding: 1rem;
+    }
+    
+    .opcoes-entrega {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .cupom-area {
+        flex-direction: column;
+    }
+    
+    .botoes-final {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .page-title {
+        font-size: 1.5rem;
+    }
+}

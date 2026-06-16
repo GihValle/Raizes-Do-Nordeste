@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Carrinho - Raízes do Nordeste</title>
+    <link rel="stylesheet" href="../css/carrinho.css">
+    <link rel="icon" sizes="16x16" href="../assets/image/icon/icone.png">
+</head>
+<body>
+    
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="logotipo">
+            <a href="home.html" class="logo">
+                Raízes do Nordeste
+            </a>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="conteudo-principal">
+        <h1 class="page-title">🛒 Meu Carrinho</h1>
+        
+        <div class="carrinho-container">
+            <div class="carrinho-lista" id="carrinhoLista">
+                <!-- Itens do carrinho serão inseridos aqui -->
+            </div>
+            
+            <div class="carrinho-resumo" id="carrinhoResumo" style="display: none;">
+                <div class="resumo-item">
+                    <span>Subtotal:</span>
+                    <strong id="subtotal">R$ 0,00</strong>
+                </div>
+                <div class="resumo-item">
+                    <span>Taxa de entrega:</span>
+                    <strong id="taxaEntrega">R$ 5,00</strong>
+                </div>
+                <div class="resumo-item total">
+                    <span>TOTAL:</span>
+                    <strong id="totalCarrinho">R$ 0,00</strong>
+                </div>
+            </div>
+            
+            <div class="carrinho-botoes" id="carrinhoBotoes" style="display: none;">
+                <button class="btn-voltar" onclick="window.location.href='cardapio.html'">← Voltar ao cardápio</button>
+                <button class="btn-finalizar" id="finalizarPedido">✅ Finalizar pedido</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <h3>Raízes do Nordeste</h3>
+        <p>© 2026 Raízes do Nordeste</p>
+        <p>Todos os direitos reservados</p>
+    </footer>
+
+    <script src="../js/carrinho.js"></script>
+</body>
+</html>

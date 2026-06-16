@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - Raízes do Nordeste</title>
+    <link rel="stylesheet" href="../css/cardapio.css">
+    <link rel="icon" sizes="16x16" href="../assets/image/icon/icone.png">
+</head>
+<body>
+    
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="logotipo">
+            <a href="home.html" class="logo">Raízes do Nordeste</a>
+            <select class="localizacao-btn" id="localizacaoSelect">
+                <option value="São Paulo - SP">📍 São Paulo - SP</option>
+                <option value="Salvador - BA">📍 Salvador - BA</option>
+                <option value="Recife - PE">📍 Recife - PE</option>
+                <option value="Rio de Janeiro - RJ">📍 Rio de Janeiro - RJ</option>
+                <option value="Fortaleza - CE">📍 Fortaleza - CE</option>
+                <option value="Belo Horizonte - MG">📍 Belo Horizonte - MG</option>
+                <option value="Brasília - DF">📍 Brasília - DF</option>
+                <option value="Porto Alegre - RS">📍 Porto Alegre - RS</option>
+            </select>
+        </div>
+        
+        <div class="botoes-usuario">
+            <a href="carrinho.html" class="carrinho-btn">
+                🛒 Carrinho (<span id="carrinhoCount">0</span>)
+            </a>
+            <div class="usuario-menu">
+                <button class="usuario-btn" id="usuarioBtn">
+                    👤 <span id="userNome"></span> ▼
+                </button>
+                <div class="menu-dropdown" id="menuDropdown">
+                    <a href="dados-pessoais.html">📋 Dados Pessoais</a>
+                    <a href="enderecos.html">📍 Endereços</a>
+                    <a href="fidelidade.html">⭐ Fidelidade</a>
+                    <hr>
+                    <button id="logoutBtn">🚪 Sair</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner -->
+    <div class="banner">
+        <img src="../assets/image/banner/bannerCardapio.jpg" alt="Cardápio" onerror="this.src='../assets/image/banner/bannerPrincipal.jpg'">
+        <div class="banner-texto">
+            <h1>🍽️ Cardápio</h1>
+            <p>Descubra os sabores autênticos do Nordeste</p>
+        </div>
+    </div>
+
+    <!-- Opções de Entrega -->
+    <div class="opcoes-entrega">
+        <button class="opcao-entrega active" data-tipo="entrega">
+            <span>🚚</span> Entrega
+        </button>
+        <button class="opcao-entrega" data-tipo="retirada">
+            <span>🏪</span> Retirar na loja
+        </button>
+    </div>
+
+    <!-- Informações do Pedido -->
+    <div class="info-pedido">
+        <div class="info-card">
+            <span>📅</span>
+            <div>
+                <small>Entrega</small>
+                <strong id="dataEntrega">Hoje, 18:00-18:30</strong>
+            </div>
+        </div>
+        <div class="info-card">
+            <span>💰</span>
+            <div>
+                <small>Valor mínimo</small>
+                <strong id="valorMinimo">R$ 20,00</strong>
+            </div>
+        </div>
+        <div class="info-card">
+            <span>⏱️</span>
+            <div>
+                <small>Tempo de preparo</small>
+                <strong id="tempoPreparo">30-40 min</strong>
+            </div>
+        </div>
+    </div>
+
+    <!-- Barra de Pesquisa -->
+    <div class="barra-pesquisa">
+        <input type="text" id="pesquisa" placeholder="🔍 Busque por pratos, bebidas ou sobremesas...">
+    </div>
+
+    <!-- Categorias -->
+    <div class="categorias">
+        <button class="cat active" data-cat="pratos">🍽️ Pratos</button>
+        <button class="cat" data-cat="bebidas">🥤 Bebidas</button>
+        <button class="cat" data-cat="acompanhamentos">🍚 Acompanhamentos</button>
+        <button class="cat" data-cat="sobremesas">🍰 Sobremesas</button>
+    </div>
+
+    <!-- Lista de Itens -->
+    <main class="conteudo-principal">
+        <div class="items" id="itemsList"></div>
+    </main>
+
+    <!-- Detalhes do Prato -->
+    <div class="popup-prato" id="popupPrato">
+        <div class="popup-prato-content">
+            <button class="popup-fechar" id="fecharPopupPrato">&times;</button>
+            
+            <div class="popup-prato-img">
+                <img id="popupPratoImg" src="" alt="Prato">
+            </div>
+            
+            <div class="popup-prato-info">
+                <h2 id="popupPratoNome">Nome do Prato</h2>
+                <p class="popup-prato-desc" id="popupPratoDesc">Descrição do prato</p>
+                <p class="popup-prato-preco" id="popupPratoPreco">R$ 0,00</p>
+                
+                <div class="popup-comentario">
+                    <label for="comentarioPrato">Alguma observação? (opcional)</label>
+                    <textarea id="comentarioPrato" rows="3" placeholder="Ex: sem cebola, bem passado, extra queijo..."></textarea>
+                </div>
+                
+                <div class="popup-botoes">
+                    <button class="popup-cancelar" id="cancelarPopup">Cancelar</button>
+                    <button class="popup-adicionar" id="adicionarComObservacao">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <h3>Raízes do Nordeste</h3>
+        <p>© 2026 Raízes do Nordeste</p>
+        <p>Todos os direitos reservados</p>
+    </footer>
+
+    <script src="../js/cardapio.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raízes do Nordeste - Home</title>
+
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="icon" sizes="16x16" href="../assets/image/icon/icone.png">
+</head>
+<body>
+    
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="logotipo">
+            <a href="home.html" class="logo">
+                Raízes do Nordeste
+            </a>
+
+            <select class="localizacao-btn" id="localizacaoSelect">
+                <option value="">📍 Escolha uma Unidade</option>
+                <option value="Salvador - BA">Salvador - BA</option>
+                <option value="Fortaleza - CE">Fortaleza - CE</option>
+                <option value="Brasília - DF">Brasília - DF</option>
+                <option value="Belo Horizonte - MG">Belo Horizonte - MG</option>
+                <option value="Recife - PE">Recife - PE</option>
+                <option value="Rio de Janeiro - RJ">Rio de Janeiro - RJ</option>
+                <option value="Porto Alegre - RS">Porto Alegre - RS</option>
+                <option value="São Paulo - SP">São Paulo - SP</option>
+            </select>
+        </div>
+        
+        <div class="botoes-usuario">
+            <a href="carrinho.html" class="carrinho-btn">
+                🛒 Carrinho (<span id="carrinhoCount">0</span>)
+            </a>
+            
+            <!-- Dropdown de Pedidos -->
+            <div class="pedidos-dropdown">
+                <button class="pedidos-btn" id="pedidosBtn">
+                    📦 Meus Pedidos ▼
+                </button>
+                <div class="pedidos-menu" id="pedidosMenu">
+                    <button class="pedido-menu-item" id="pedidoEmAndamentoBtn">
+                        <span>🚚</span> Pedido em andamento
+                    </button>
+                    <button class="pedido-menu-item" id="historicoPedidosBtn">
+                        <span>📜</span> Histórico de pedidos
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Menu do Usuário -->
+            <div class="usuario-menu">
+                <button class="usuario-btn" id="usuarioBtn">
+                    <span class="user-nome" id="userNome"></span>
+                    <span class="seta">▼</span>
+                </button>
+                
+                <div class="menu-dropdown" id="menuDropdown">
+                    <a href="dados-pessoais.html" class="menu-item">
+                        <span>👤</span> Dados Pessoais
+                    </a>
+                    <a href="enderecos.html" class="menu-item">
+                        <span>📍</span> Endereços
+                    </a>
+                    <a href="fidelidade.html" class="menu-item">
+                        <span>⭐</span> Fidelidade
+                    </a>
+                    <hr class="menu-divider">
+                    <button class="menu-item logout-item" id="logoutBtn">
+                        <span>🚪</span> Sair da conta
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Principal -->
+    <section class="banner">
+        <img src="../assets/image/banner/bannerPrincipal.jpg" alt="Comida nordestina">
+        <div class="banner-content">
+            <h1>Raízes do Nordeste</h1>
+            <p>Os sabores autênticos do Nordeste!</p>
+        </div>
+    </section>
+
+    <!-- Cardápio -->
+    <section class="secao-cardapio">
+        <div class="cardapio-link">
+            <h2> Cardápio</h2>
+            <a href="cardapio.html" class="ver-mais">Ver mais →</a>
+        </div>
+        <div class="grid-cardapio" id="gridCardapio">
+            <!-- Os pratos serão inseridos aqui via JavaScript -->
+        </div>
+    </section>
+
+    <!-- Promoções -->
+    <section class="secao-promocoes">
+        <h2> Promoções</h2>
+        <div class="grid-promocoes" id="gridPromocoes">
+            <!-- As promoções serão inseridas aqui via JavaScript -->
+        </div>
+    </section>
+
+    <!-- Pop-up de Pedido em Andamento -->
+    <div class="pedido-popup" id="pedidoPopup">
+        <div class="popup-content">
+            <div class="popup-header">
+                <span class="popup-icon">🚚</span>
+                <h3>Pedido em andamento</h3>
+                <button class="popup-fechar" id="fecharPopup">&times;</button>
+            </div>
+            <div class="popup-body">
+                <div class="popup-status">
+                    <div class="status-step active">
+                        <span class="step-icon">✅</span>
+                        <span class="step-text">Pedido confirmado</span>
+                    </div>
+                    <div class="status-line"></div>
+                    <div class="status-step">
+                        <span class="step-icon">👨‍🍳</span>
+                        <span class="step-text">Em preparo</span>
+                    </div>
+                    <div class="status-line"></div>
+                    <div class="status-step">
+                        <span class="step-icon">🚴</span>
+                        <span class="step-text">Saiu para entrega</span>
+                    </div>
+                    <div class="status-line"></div>
+                    <div class="status-step">
+                        <span class="step-icon">🏠</span>
+                        <span class="step-text">Entregue</span>
+                    </div>
+                </div>
+                <div class="popup-info">
+                    <p><strong>Pedido #<span id="pedidoNumero">12345</span></strong></p>
+                    <p>Previsão de entrega: <span id="pedidoPrevisao">30-40 min</span></p>
+                    <p>Endereço: <span id="pedidoEndereco">Rua das Flores, 123</span></p>
+                </div>
+                <button class="popup-btn" id="acompanharPedidoBtn">Acompanhar pedido</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <h3>Raízes do Nordeste</h3>
+        <p>© 2026 Raízes do Nordeste</p>
+        <p>Todos os direitos reservados</p>
+    </footer>
+
+    <script src="../js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fidelidade - Raízes do Nordeste</title>
+
+    <link rel="stylesheet" href="../css/fidelidade.css">
+    <link rel="icon" sizes="16x16" href="../assets/image/icon/icone.png">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logotipo">
+            <a href="home.html" class="logo">
+                Raízes do Nordeste
+            </a>
+        </div>
+    </header>
+
+    <!-- Seção de Pontos Atuais -->
+    <section class="secao-pontos">
+        <div class="card-pontos">
+            <div class="pontos-header">
+                <span class="pontos-icon">⭐</span>
+                <span class="pontos-titulo">Meus Pontos</span>
+            </div>
+
+            <div class="pontos-valor" id="pontosAtuais">0</div>
+
+            <div class="pontos-progresso">
+                <div class="progresso-bar">
+                    <div class="progresso-fill" id="progressoFill" style="width: 0%"></div>
+                </div>
+                <p class="progresso-texto">Faltam <span id="pontosProximoNivel">100</span> pontos para o próximo nível</p>
+            </div>
+
+            <div class="nivel-info">
+                <span class="nivel-atual" id="nivelAtual">Iniciante</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Como Ganhar Pontos -->
+    <section class="secao-como-ganhar">
+        <h2>💰 Como ganhar pontos</h2>
+
+        <div class="regras-lista">
+            <div class="regra-item">
+                <span class="regra-icon">🍽️</span>
+                <div class="regra-info">
+                    <span class="regra-titulo">Cada real gasto</span>
+                    <span class="regra-pontos">1 ponto = R$ 1,00</span>
+                </div>
+            </div>
+
+            <div class="regra-item">
+                <span class="regra-icon">🎂</span>
+                <div class="regra-info">
+                    <span class="regra-titulo">Aniversário</span>
+                    <span class="regra-pontos">+50 pontos</span>
+                </div>
+            </div>
+
+            <div class="regra-item">
+                <span class="regra-icon">📱</span>
+                <div class="regra-info">
+                    <span class="regra-titulo">Avaliar pedido</span>
+                    <span class="regra-pontos">+10 pontos</span>
+                </div>
+            </div>
+
+            <div class="regra-item">
+                <span class="regra-icon">👥</span>
+                <div class="regra-info">
+                    <span class="regra-titulo">Indicar amigo</span>
+                    <span class="regra-pontos">+30 pontos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Recompensas Disponíveis -->
+    <section class="secao-recompensas">
+        <h2>🎁 Recompensas disponíveis</h2>
+
+        <div class="recompensas-grid" id="recompensasGrid">
+            <!-- Recompensas serão inseridas via JS -->
+        </div>
+    </section>
+
+    <!-- Seção Histórico de Pontos -->
+    <section class="secao-historico">
+        <h2>📜 Histórico de pontos</h2>
+
+        <div class="historico-lista" id="historicoLista">
+            <!-- Histórico será inserido via JS -->
+        </div>
+    </section>
+
+    <!-- Botão voltar -->
+    <div class="voltar-container">
+        <button onclick="window.location.href='home.html'" class="btn-voltar">
+            ← Voltar para Home
+        </button>
+    </div>
+
+    <footer class="rodape">
+        <h3>Raízes do Nordeste</h3>
+        <p>© 2026 Raízes do Nordeste</p>
+        <p>Todos os direitos reservados</p>
+    </footer>
+
+    <!-- Modal de Resgate -->
+    <div class="modal" id="modalResgate">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🎁 Resgatar Recompensa</h2>
+                <span class="modal-fechar" id="fecharModal">&times;</span>
+            </div>
+            
+            <div class="modal-body">
+                <div class="recompensa-info" id="recompensaInfo"></div>
+                <div class="botoes-modal">
+                    <button class="btn-cancelar" id="cancelarResgate">Cancelar</button>
+                    <button class="btn-resgatar" id="confirmarResgate">Resgatar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/fidelidade.js"></script>
+</body>
+</html>

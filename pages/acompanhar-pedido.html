@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acompanhar Pedido - Raízes do Nordeste</title>
+    <link rel="stylesheet" href="../css/acompanhar-pedido.css">
+    <link rel="icon" sizes="16x16" href="../assets/image/icon/icone.png">
+</head>
+<body>
+    
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="logotipo">
+            <a href="home.html" class="logo">
+                Raízes do Nordeste
+            </a>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="conteudo-principal">
+        <h1 class="page-title">🚚 Acompanhar Pedido</h1>
+        
+        <div class="acompanhar-container">
+            
+            <!-- Número do pedido -->
+            <div class="pedido-info">
+                <span class="pedido-numero-label">Pedido #</span>
+                <span class="pedido-numero" id="pedidoNumero">12345</span>
+            </div>
+
+            <!-- Barra de status -->
+            <div class="status-container">
+                <div class="status-step" data-step="confirmado">
+                    <div class="step-circle">✅</div>
+                    <div class="step-text">Confirmado</div>
+                </div>
+                <div class="status-line"></div>
+                <div class="status-step" data-step="preparo">
+                    <div class="step-circle">👨‍🍳</div>
+                    <div class="step-text">Em preparo</div>
+                </div>
+                <div class="status-line"></div>
+                <div class="status-step" data-step="entrega">
+                    <div class="step-circle">🚴</div>
+                    <div class="step-text">Saiu para entrega</div>
+                </div>
+                <div class="status-line"></div>
+                <div class="status-step" data-step="entregue">
+                    <div class="step-circle">🏠</div>
+                    <div class="step-text">Entregue</div>
+                </div>
+            </div>
+
+            <!-- Previsão de entrega -->
+            <div class="previsao-card">
+                <span class="previsao-icon">⏱️</span>
+                <div class="previsao-info">
+                    <span class="previsao-label">Previsão de entrega</span>
+                    <span class="previsao-valor" id="previsaoEntrega">30-40 min</span>
+                </div>
+            </div>
+
+            <!-- Endereço de entrega -->
+            <div class="endereco-card" id="enderecoCard">
+                <span class="endereco-icon">📍</span>
+                <div class="endereco-info">
+                    <span class="endereco-label">Endereço de entrega</span>
+                    <span class="endereco-valor" id="enderecoEntrega">Rua das Flores, 123 - Centro</span>
+                </div>
+            </div>
+
+            <!-- Resumo do pedido -->
+            <div class="resumo-card">
+                <h2>📋 Resumo do pedido</h2>
+                <div class="resumo-itens" id="resumoItens">
+                    <!-- Itens serão inseridos aqui -->
+                </div>
+                <div class="resumo-total">
+                    <span>Total</span>
+                    <strong id="totalPedido">R$ 0,00</strong>
+                </div>
+            </div>
+
+            <!-- Botão voltar -->
+            <button class="btn-voltar" onclick="window.location.href='home.html'">
+                ← Voltar para Home
+            </button>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <h3>Raízes do Nordeste</h3>
+        <p>© 2026 Raízes do Nordeste | Todos os direitos reservados</p>
+    </footer>
+
+    <script src="../js/acompanhar-pedido.js"></script>
+</body>
+</html>

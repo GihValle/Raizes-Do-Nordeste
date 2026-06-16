@@ -1,0 +1,412 @@
+/* Padrão das Páginas */
+:root {
+    --terracota: #C65D2E;
+    --dourado: #E9A03B;
+    --verde: #4E7A4A;
+    --bege: #F8F3EA;
+    --marrom: #3A2A1E;
+    --fonte-titulo: 'Merriweather', serif;
+    --fonte-texto: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bege);
+    color: var(--marrom);
+    font-family: var(--fonte-texto);
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: white;
+    border-bottom: 2px solid var(--terracota);
+    padding: 1rem;
+}
+
+.logo {
+    font-family: var(--fonte-titulo);
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--terracota);
+    text-align: center;
+    display: block;
+}
+
+/* Conteúdo principal */
+.main-content {
+    flex: 1;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    width: 100%;
+}
+
+/* Título */
+.page-title {
+    font-family: var(--fonte-titulo);
+    color: var(--terracota);
+    font-size: 1.8rem;
+    margin: 2rem 0 1.5rem;
+    text-align: center;
+}
+
+/* Lista de endereços */
+.enderecos-lista {
+    margin-bottom: 1.5rem;
+}
+
+.endereco-card {
+    background-color: white;
+    border-radius: 20px;
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.endereco-card.principal {
+    border: 2px solid var(--dourado);
+    background: linear-gradient(135deg, white 0%, #FFF9F0 100%);
+}
+
+.endereco-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--dourado);
+}
+
+.endereco-nome {
+    font-family: var(--fonte-titulo);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--terracota);
+}
+
+.endereco-principal-badge {
+    background-color: var(--dourado);
+    color: white;
+    padding: 0.2rem 0.6rem;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.endereco-detalhes {
+    font-size: 0.9rem;
+    color: var(--marrom);
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.endereco-acoes {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+.btn-endereco {
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 10px;
+    font-family: var(--fonte-texto);
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.btn-editar-endereco {
+    background-color: var(--dourado);
+    color: white;
+}
+
+.btn-editar-endereco:hover {
+    background-color: var(--terracota);
+}
+
+.btn-deletar-endereco {
+    background-color: #ddd;
+    color: var(--marrom);
+}
+
+.btn-deletar-endereco:hover {
+    background-color: var(--terracota);
+    color: white;
+}
+
+.btn-principal-endereco {
+    background-color: var(--verde);
+    color: white;
+}
+
+.btn-principal-endereco:hover {
+    background-color: var(--dourado);
+}
+
+.endereco-vazio {
+    text-align: center;
+    padding: 3rem;
+    background-color: white;
+    border-radius: 20px;
+    color: #999;
+}
+
+/* Botões principais */
+.btn-add-endereco {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--verde);
+    color: white;
+    border: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.btn-add-endereco:hover {
+    background-color: var(--terracota);
+}
+
+.btn-voltar {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--dourado);
+    color: white;
+    border: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn-voltar:hover {
+    background-color: var(--terracota);
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal.show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: white;
+    border-radius: 24px;
+    width: 90%;
+    max-width: 550px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-pequeno {
+    max-width: 400px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    border-bottom: 2px solid var(--terracota);
+}
+
+.modal-header h2 {
+    font-family: var(--fonte-titulo);
+    color: var(--terracota);
+    font-size: 1.3rem;
+}
+
+.modal-fechar {
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #999;
+}
+
+.modal-fechar:hover {
+    color: var(--terracota);
+}
+
+.modal-body {
+    padding: 1.5rem;
+}
+
+/* Formulário */
+.campo {
+    margin-bottom: 1rem;
+}
+
+.campo label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--marrom);
+    margin-bottom: 0.3rem;
+}
+
+.campo input, 
+.campo select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid var(--dourado);
+    border-radius: 12px;
+    font-family: var(--fonte-texto);
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.campo input:focus, 
+.campo select:focus {
+    border-color: var(--terracota);
+}
+
+.campo-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.botoes-modal {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.btn-salvar, 
+.btn-cancelar, 
+.btn-deletar {
+    flex: 1;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-salvar {
+    background-color: var(--verde);
+    color: white;
+}
+
+.btn-salvar:hover {
+    background-color: var(--terracota);
+}
+
+.btn-cancelar {
+    background-color: #ddd;
+    color: var(--marrom);
+}
+
+.btn-cancelar:hover {
+    background-color: #bbb;
+}
+
+.btn-deletar {
+    background-color: var(--terracota);
+    color: white;
+}
+
+.btn-deletar:hover {
+    background-color: var(--marrom);
+}
+
+/* Rodapé */
+.rodape {
+    background-color: var(--marrom);
+    color: var(--bege);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+.rodape h3 {
+    font-family: var(--fonte-titulo);
+    color: var(--dourado);
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.rodape p {
+    font-size: 0.8rem;
+    opacity: 0.9;
+}
+
+/* Mensagem */
+.mensagem {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    z-index: 9999;
+}
+
+.mensagem.sucesso {
+    background-color: var(--verde);
+    color: white;
+}
+
+.mensagem.erro {
+    background-color: var(--terracota);
+    color: white;
+}
+
+/* Responsivo */
+@media (min-width: 768px) {
+    .cabecalho {
+        padding: 1rem 2rem;
+    }
+    
+    .logo {
+        font-size: 2rem;
+        text-align: left;
+    }
+    
+    .page-title {
+        font-size: 2.2rem;
+        margin: 2rem 0 2rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .page-title {
+        font-size: 1.5rem;
+        margin: 1.5rem 0 1rem;
+    }
+    
+    .campo-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    
+    .modal-content {
+        width: 95%;
+    }
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Pedido - Raízes do Nordeste</title>
+    <link rel="stylesheet" href="../css/finalizar-pedido.css">
+    <link rel="icon" sizes="16x16" href="../assets/image/icon/icone.png">
+</head>
+<body>
+    
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="logotipo">
+            <a href="home.html" class="logo">
+                Raízes do Nordeste
+            </a>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="conteudo-principal">
+        <h1 class="page-title">📋 Finalizar Pedido</h1>
+        
+        <div class="finalizar-container">
+            
+            <!-- Itens do pedido -->
+            <div class="secao">
+                <h2>🛒 Itens do pedido</h2>
+                <div class="itens-lista" id="itensLista"></div>
+                <div class="subtotal">
+                    <span>Subtotal:</span>
+                    <strong id="subtotalValor">R$ 0,00</strong>
+                </div>
+            </div>
+
+            <!-- Tipo de entrega -->
+            <div class="secao">
+                <h2>🚚 Entrega</h2>
+                <div class="opcoes-entrega">
+                    <label class="radio-label">
+                        <input type="radio" name="tipoEntrega" value="entrega" checked>
+                        <span>📦 Entrega (R$ 5,00)</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="tipoEntrega" value="retirada">
+                        <span>🏪 Retirar na loja (Grátis)</span>
+                    </label>
+                </div>
+                
+                <!-- Endereço (só aparece se for entrega) -->
+                <div id="enderecoDiv">
+                    <label for="enderecoSelect">Endereço de entrega</label>
+                    <select id="enderecoSelect">
+                        <option value="">Selecione um endereço</option>
+                    </select>
+                    <a href="enderecos.html" class="link-novo-endereco">+ Adicionar novo endereço</a>
+                </div>
+            </div>
+
+            <!-- Cupom de desconto -->
+            <div class="secao">
+                <h2>🏷️ Cupom de desconto</h2>
+                <div class="cupom-area">
+                    <input type="text" id="cupomInput" placeholder="Digite seu cupom">
+                    <button id="aplicarCupomBtn">Aplicar</button>
+                </div>
+                <div id="cupomMensagem" class="cupom-mensagem"></div>
+            </div>
+
+            <!-- CPF/CNPJ na nota -->
+            <div class="secao">
+                <h2>📄 Nota Fiscal</h2>
+                <div class="cpf-area">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="cpfCheckbox">
+                        <span>Incluir CPF/CNPJ na nota fiscal</span>
+                    </label>
+                    <div id="cpfInputDiv" style="display: none;">
+                        <input type="text" id="cpfInput" placeholder="Digite seu CPF ou CNPJ">
+                        <small>Ex: 123.456.789-00 ou 12.345.678/0001-90</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Método de pagamento -->
+            <div class="secao">
+                <h2>💳 Pagamento</h2>
+                <p class="pagamento-info">O pagamento será processado externamente após a confirmação do pedido.</p>
+                <div class="metodos-pagamento">
+                    <div class="metodo-item">
+                        <span>💳 Cartão de crédito</span>
+                    </div>
+                    <div class="metodo-item">
+                        <span>📱 Pix</span>
+                    </div>
+                    <div class="metodo-item">
+                        <span>💰 Dinheiro</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resumo final -->
+            <div class="secao resumo-final">
+                <div class="resumo-linha">
+                    <span>Subtotal:</span>
+                    <strong id="resumoSubtotal">R$ 0,00</strong>
+                </div>
+                <div class="resumo-linha">
+                    <span>Taxa de entrega:</span>
+                    <strong id="resumoTaxa">R$ 5,00</strong>
+                </div>
+                <div class="resumo-linha cupom-linha" id="cupomLinha" style="display: none;">
+                    <span>Desconto do cupom:</span>
+                    <strong id="descontoValor">- R$ 0,00</strong>
+                </div>
+                <div class="resumo-linha total">
+                    <span>TOTAL:</span>
+                    <strong id="totalFinal">R$ 0,00</strong>
+                </div>
+            </div>
+
+            <!-- Botões -->
+            <div class="botoes-final">
+                <button class="btn-voltar" onclick="window.location.href='carrinho.html'">← Voltar ao carrinho</button>
+                <button class="btn-finalizar" id="confirmarPedidoBtn">✅ Confirmar pedido</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <h3>Raízes do Nordeste</h3>
+        <p>© 2026 Raízes do Nordeste | Todos os direitos reservados</p>
+    </footer>
+
+    <script src="../js/finalizar-pedido.js"></script>
+</body>
+</html>

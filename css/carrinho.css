@@ -1,0 +1,279 @@
+/* Padrão das Páginas */
+:root {
+    --terracota: #C65D2E;
+    --dourado: #E9A03B;
+    --verde: #4E7A4A;
+    --bege: #F8F3EA;
+    --marrom: #3A2A1E;
+    --fonte-titulo: 'Merriweather', serif;
+    --fonte-texto: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bege);
+    color: var(--marrom);
+    font-family: var(--fonte-texto);
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: white;
+    border-bottom: 2px solid var(--terracota);
+    padding: 1rem;
+    text-align: center;
+}
+
+.logo {
+    font-family: var(--fonte-titulo);
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--terracota);
+}
+
+/* Conteúdo principal */
+.conteudo-principal {
+    flex: 1;
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    width: 100%;
+}
+
+.page-title {
+    font-family: var(--fonte-titulo);
+    color: var(--terracota);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Container */
+.carrinho-container {
+    background-color: white;
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* Lista de itens */
+.carrinho-lista {
+    margin-bottom: 1.5rem;
+    min-height: 200px;
+}
+
+.carrinho-vazio {
+    text-align: center;
+    padding: 3rem;
+    color: #999;
+}
+
+.carrinho-vazio span {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+/* Item do carrinho */
+.carrinho-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.carrinho-item-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    object-fit: cover;
+    background-color: var(--bege);
+}
+
+.carrinho-item-info {
+    flex: 1;
+}
+
+.carrinho-item-nome {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--marrom);
+    margin-bottom: 0.3rem;
+}
+
+.carrinho-item-obs {
+    font-size: 0.75rem;
+    color: var(--verde);
+    margin-bottom: 0.3rem;
+    font-style: italic;
+}
+
+.carrinho-item-preco {
+    font-size: 0.9rem;
+    color: var(--terracota);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.carrinho-item-quantidade {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.carrinho-item-quantidade button {
+    width: 30px;
+    height: 30px;
+    background-color: var(--dourado);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.carrinho-item-quantidade button:hover {
+    background-color: var(--terracota);
+}
+
+.carrinho-item-quantidade span {
+    font-weight: 600;
+    min-width: 25px;
+    text-align: center;
+}
+
+.btn-remover {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #999;
+    padding: 0 5px;
+}
+
+.btn-remover:hover {
+    color: var(--terracota);
+}
+
+/* Resumo */
+.carrinho-resumo {
+    border-top: 2px solid var(--dourado);
+    padding-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.resumo-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.resumo-item.total {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--terracota);
+    border-top: 1px solid #eee;
+    padding-top: 0.5rem;
+    margin-top: 0.3rem;
+}
+
+/* Botões */
+.carrinho-botoes {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-voltar, .btn-finalizar {
+    flex: 1;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-voltar {
+    background-color: #ddd;
+    color: var(--marrom);
+}
+
+.btn-voltar:hover {
+    background-color: #bbb;
+}
+
+.btn-finalizar {
+    background-color: var(--verde);
+    color: white;
+}
+
+.btn-finalizar:hover {
+    background-color: var(--terracota);
+}
+
+/* Rodapé */
+.rodape {
+    background-color: var(--marrom);
+    color: var(--bege);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+.rodape h3 {
+    font-family: var(--fonte-titulo);
+    color: var(--dourado);
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.rodape p {
+    font-size: 0.8rem;
+    opacity: 0.9;
+}
+
+/* Mensagem */
+.mensagem {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--verde);
+    color: white;
+    padding: 10px 24px;
+    border-radius: 40px;
+    font-size: 14px;
+    z-index: 1000;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .carrinho-container {
+        padding: 1rem;
+    }
+    
+    .carrinho-item-img {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .carrinho-botoes {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .page-title {
+        font-size: 1.5rem;
+    }
+}

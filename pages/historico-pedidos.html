@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico de Pedidos - Raízes do Nordeste</title>
+    
+    <link rel="stylesheet" href="../css/historico-pedidos.css">
+    <link rel="icon" sizes="16x16" href="../assets/image/icon/icone.png">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logotipo">
+            <a href="home.html" class="logo">
+                Raízes do Nordeste
+            </a>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="main-content">
+        <h1 class="page-title">📜 Histórico de Pedidos</h1>
+        
+        <div class="filtros">
+            <button class="filtro-btn active" data-filtro="todos">Todos</button>
+            <button class="filtro-btn" data-filtro="entregue">Entregues</button>
+            <button class="filtro-btn" data-filtro="cancelado">Cancelados</button>
+        </div>
+        
+        <div class="pedidos-lista" id="pedidosLista">
+            <!-- Pedidos serão inseridos via JS -->
+        </div>
+        
+        <div class="voltar-container">
+            <button onclick="window.location.href='home.html'" class="btn-voltar">
+                ← Voltar para Home
+            </button>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <h3>Raízes do Nordeste</h3>
+        <p>© 2026 Raízes do Nordeste</p>
+        <p>Todos os direitos reservados</p>
+    </footer>
+
+    <script src="../js/historico-pedidos.js"></script>
+</body>
+</html>
